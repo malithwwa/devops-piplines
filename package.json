@@ -1,0 +1,21 @@
+{
+  "name": "devops-piplines",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/malithwwa/devops-piplines#readme",
+  "bugs": {
+    "url": "https://github.com/malithwwa/devops-piplines/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malithwwa/devops-piplines.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  }
+}
